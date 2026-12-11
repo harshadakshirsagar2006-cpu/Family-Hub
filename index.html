@@ -1,0 +1,91 @@
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#526b5b">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Family Hub</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>🏠 Family Hub</h2>
+    <p>Your Family, One Place ❤️</p>
+</header>
+
+<main>
+    <section class="welcome">
+        <h2>Welcome Home! ❤️</h2>
+        <p>Manage your family life easily.</p>
+    </section>
+
+    <h3>Our Family Services</h3>
+
+    <section class="grid">
+        <div class="card" onclick="openSection('calendar')">📅<h3>Calendar</h3></div>
+        <div class="card" onclick="openSection('grocery')">🛒<h3>Grocery</h3></div>
+        <div class="card" onclick="openSection('expenses')">💰<h3>Expenses</h3></div>
+        <div class="card" onclick="openSection('reminders')">🔔<h3>Reminders</h3></div>
+        <div class="card" onclick="openSection('memories')">❤️<h3>Memories</h3></div>
+        <div class="card" onclick="openSection('family')">👨‍👩‍👧‍👦<h3>Family</h3></div>
+    </section>
+
+    <section id="calendar" class="panel">
+        <h2>📅 Family Calendar</h2>
+        <input type="date" id="eventDate">
+        <input type="text" id="eventName" placeholder="Birthday or event name">
+        <button onclick="addEvent()">Add Event</button>
+        <ul id="eventList"></ul>
+    </section>
+
+    <section id="grocery" class="panel">
+        <h2>🛒 Grocery List</h2>
+        <input id="groceryInput" placeholder="Enter item">
+        <button onclick="addGrocery()">Add Item</button>
+        <ul id="groceryList"></ul>
+    </section>
+
+    <section id="expenses" class="panel">
+        <h2>💰 Expense Tracker</h2>
+        <input id="expenseName" placeholder="Expense name">
+        <input id="expenseAmount" type="number" placeholder="Amount ₹">
+        <button onclick="addExpense()">Add Expense</button>
+        <h3>Total: ₹<span id="total">0</span></h3>
+        <ul id="expenseList"></ul>
+    </section>
+
+    <section id="reminders" class="panel">
+        <h2>🔔 Reminders</h2>
+        <input id="reminderInput" placeholder="Enter reminder">
+        <button onclick="addReminder()">Add Reminder</button>
+        <ul id="reminderList"></ul>
+    </section>
+
+    <section id="memories" class="panel">
+        <h2>❤️ Family Memories</h2>
+        <textarea id="memoryInput" placeholder="Write a special memory..."></textarea>
+        <button onclick="addMemory()">Save Memory</button>
+        <ul id="memoryList"></ul>
+    </section>
+
+    
+<section id="family" class="panel">
+    <h2>❤️ Our Happy Family</h2>
+
+    <div class="family-grid">
+        <div class="member">👨‍🦱<h3>Pappa</h3></div>
+        <div class="member">👩<h3>Mummy</h3></div>
+
+        <div class="member">👧<h3>Daughter 1</h3></div>
+        <div class="member">👧<h3>Daughter 2</h3></div>
+        <div class="member">👧<h3>Daughter 3</h3></div>
+
+        <div class="member">👨<h3>Kaka</h3></div>
+        <div class="member">👩‍🦰<h3>Kaku</h3></div>
+
+        <div class="member">👵<h3>Aaji</h3></div>
+        <div class="member">👴<h3>Baba</h3></div>
+    </div>
+</section>

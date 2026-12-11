@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f4ef;
+    color: #333;
+}
+
+header {
+    background: #526b5b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 0 0 25px 25px;
+}
+
+header p {
+    margin-top: 8px;
+}
+
+main {
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+}
+
+.welcome {
+    background: #e4eadf;
+    padding: 25px;
+    border-radius: 18px;
+    margin-bottom: 25px;
+}
+
+.welcome h2 {
+    color: #405c49;
+    margin-bottom: 10px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin: 15px 0 25px;
+}
+
+.card {
+    background: white;
+    padding: 25px 10px;
+    border-radius: 18px;
+    text-align: center;
+    font-size: 30px;
+    cursor: pointer;
+    box-shadow: 0 3px 10px #00000010;
+}
+
+.card h3 {
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.card:hover {
+    background: #e4eadf;
+}
+
+.panel {
+    display: none;
+    background: white;
+    padding: 20px;
+    border-radius: 18px;
+    margin-top: 20px;
+}
+
+.panel h2 {
+    margin-bottom: 15px;
+    color: #526b5b;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 7px 0;
+    border: 1px solid #ccc;
+    border-radius: 9px;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 90px;
+}
+
+button {
+    background: #526b5b;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 9px;
+    cursor: pointer;
+    margin: 6px 0;
+}
+
+button:hover {
+    background: #354c3d;
+}
+
+ul {
+    margin: 15px 0 0 20px;
+}
+
+li {
+    padding: 9px 0;
+    border-bottom: 1px solid #eee;
+}
+
+li button {
+    padding: 6px 10px;
+    margin-left: 8px;
+    font-size: 12px;
+}
+
+.back {
+    width: 100%;
+    margin-top: 20px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    padding: 15px;
+    color: #777;
+}
+
+@media (max-width: 350px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.family-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.member {
+    background: #e4eadf;
+    padding: 20px 10px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 35px;
+}
+
+.member h3 {
+    font-size: 16px;
+    margin-top: 10px;
+}
